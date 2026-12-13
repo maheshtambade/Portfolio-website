@@ -1,5 +1,5 @@
 # Portfolio-website
-This is my professional portfolio website where i showcase my work experience
+This is my Professional Portfolio Website where i showcase my work experience
 
 
 ---live portfoio link ---
