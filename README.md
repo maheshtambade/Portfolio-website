@@ -8,5 +8,5 @@ What I'm currently up to:
 • 💼 Open to full-time roles and internships in [ Web Development Role]
 
 
----live portfoio link ---
+---Live portfoio link ---
 https://maheshtambade.github.io/Portfolio-website/
