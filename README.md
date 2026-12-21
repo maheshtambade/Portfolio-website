@@ -5,7 +5,7 @@ I created this website to showcase my journey, technical skills, and the project
 What I'm currently up to:
 • 🌱 Learning [Current Skill/Framework, e.g. javaScript]
 • 👯 Looking to collaborate on open-source beginner projects
-• 💼 Open to full-time roles and internships in [Target Role]
+• 💼 Open to full-time roles and internships in [ Web Development Role]
 
 
 ---live portfoio link ---
